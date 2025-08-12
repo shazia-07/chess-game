@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Chess Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Complete Chess Game</h1>
+        </header>
+
+        <div class="game-info">
+            <div class="turn-indicator" id="turn-display">White to move</div>
+            <div class="game-status" id="game-status"></div>
+            <div class="captured-pieces">
+                <div class="captured-white">
+                    <h3>White Captured:</h3>
+                    <div id="white-captured"></div>
+                </div>
+                <div class="captured-black">
+                    <h3>Black Captured:</h3>
+                    <div id="black-captured"></div>
+                </div>
+            </div>
+        </div>
+
+        <main>
+            <div class="board-container">
+                <div id="chess-board" class="chessboard"></div>
+            </div>
+
+            <aside>
+                <div class="game-controls">
+                    <button id="new-game-btn">New Game</button>
+                    <button id="undo-btn">Undo Move</button>
+                    <button id="flip-btn">Flip Board</button>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script_fixed.js"></script>
+</body>
+</html>
